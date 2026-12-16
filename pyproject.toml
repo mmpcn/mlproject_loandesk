@@ -1,0 +1,23 @@
+[project]
+name = "loandesk"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Margarida Castro Neves", email = "mmcastroneves@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.168.1",
+    "joblib>=1.6.0",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.10.0",
+    "uvicorn>=0.58.0",
+]
+
+[project.scripts]
+loandesk = "loandesk:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"

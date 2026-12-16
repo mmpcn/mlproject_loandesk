@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv
+
+# MLflow experiment tracking (local only)
+mlruns/
+mlflow.db
+mlartifacts/
+
+# data created by scripts (the raw csv IS committed)
+data/clean.csv
+
+# trained models are built by src/train.py, not stored in git
+models/*.joblib
+
+# secrets
+.env
